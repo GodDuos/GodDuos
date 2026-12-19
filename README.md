@@ -3,7 +3,6 @@ ${\textsf{\color{#23376B}Cause}}$ ${\textsf{\color{#243976}you}}$ ${\textsf{\col
 
   <br>
   <br> 
-  <br>
   <br> 
   
   
