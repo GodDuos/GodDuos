@@ -14,4 +14,4 @@ ${\textsf{\color{#23376B}Cause}}$ ${\textsf{\color{#243976}you}}$ ${\textsf{\col
   <br> 
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Playfair+Display&pause=1000&color=481F52&multiline=true&width=435&lines=You+should+be+proud+of+yourself;I'm+proud+of+you" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Playfair+Display&pause=1000&color=481F52&center=true&vCenter=true&multiline=true&width=435&lines=You+should+be+proud+of+yourself;I'm+proud+of+you" alt="Typing SVG" /></a>
